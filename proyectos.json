@@ -1,0 +1,201 @@
+{
+ "version": 2,
+ "app": {
+  "build": 3,
+  "apk": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/app/AsesoresEmpoderados.apk"
+ },
+ "proyectos": [
+  {
+   "id": "mito",
+   "nombre": "Proyecto Mito",
+   "zona": "Mito - Concepción",
+   "color": "E53935",
+   "desde": 9900,
+   "inicial": 5000,
+   "meses": 6,
+   "pago": "Inicial S/ 5,000 y hasta 6 meses sin intereses",
+   "papeles": "Registros Públicos + compraventa notarial",
+   "referencias": [
+    "A 5 minutos de la plaza de Mito"
+   ],
+   "lat": -11.926419,
+   "lng": -75.33401,
+   "mapa": "https://maps.app.goo.gl/oxJegMnNSvHYK9m76",
+   "videos": [
+    {
+     "titulo": "Video explicado",
+     "url": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/mito-explicado-v1.mp4"
+    }
+   ],
+   "catalogo": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/catalogo-mito-v1.pdf",
+   "plano": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/plano-mito-v1.jpg"
+  },
+  {
+   "id": "concepcion",
+   "nombre": "Lotes en Concepción",
+   "zona": "Concepción",
+   "color": "8E24AA",
+   "desde": 12000,
+   "inicialPct": 50,
+   "meses": 6,
+   "pago": "Inicial del 50 % y hasta 6 meses sin intereses",
+   "papeles": "Inscrito en Registros Públicos",
+   "referencias": [
+    "A 7 minutos de la plaza de Concepción",
+    "A 3 minutos de la Carretera Central",
+    "A 3 cuadras del ferrocarril",
+    "197 lotes de 100 m² con áreas verdes"
+   ],
+   "lat": -11.916438,
+   "lng": -75.336007,
+   "mapa": "https://maps.app.goo.gl/BUcn9vwbczisXiGL9",
+   "videos": [
+    {
+     "titulo": "Así nace tu barrio",
+     "url": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/concepcion-asi-nace-v1.mp4"
+    }
+   ],
+   "catalogo": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/catalogo-concepcion-v1.pdf",
+   "plano": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/plano-concepcion-v1.jpg"
+  },
+  {
+   "id": "mirador",
+   "nombre": "Mirador Bicentenario",
+   "zona": "Coop. Santa Isabel - Huancayo",
+   "color": "00897B",
+   "desde": 17000,
+   "inicial": 8000,
+   "meses": 6,
+   "pago": "Inicial S/ 8,000 y hasta 6 meses sin intereses",
+   "papeles": "Predio matriz en Registros Públicos + compraventa notarial. OJO: el lote NO está inscrito; no digas «inscrito»",
+   "referencias": [
+    "A 3 min del Parque Bicentenario",
+    "A 5 min del Hospital La Libertad",
+    "A 10 min de la U. Continental y la UPLA"
+   ],
+   "lat": -12.054868,
+   "lng": -75.180817,
+   "mapa": "https://maps.app.goo.gl/TcaY9mbahnVphzc69",
+   "videos": [
+    {
+     "titulo": "Video del proyecto",
+     "url": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/mirador-bicentenario-v1.mp4"
+    }
+   ],
+   "catalogo": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/catalogo-mirador-v1.pdf",
+   "plano": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/plano-mirador-v1.jpg"
+  },
+  {
+   "id": "cajas",
+   "nombre": "Bosque Dorado",
+   "zona": "San Agustín de Cajas",
+   "color": "F9A825",
+   "desde": 20000,
+   "pago": "Facilidades de pago",
+   "papeles": "Matriz titulada + compraventa notarial",
+   "referencias": [
+    "A 15 minutos de la UNCP",
+    "A 12 minutos del Mercado Unicachi"
+   ],
+   "lat": -11.99474,
+   "lng": -75.236289,
+   "mapa": "https://maps.app.goo.gl/i4STwEoXmeyNmCLv9",
+   "videos": [
+    {
+     "titulo": "Video explicado",
+     "url": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/cajas-explicado-v1.mp4"
+    },
+    {
+     "titulo": "Antes y después",
+     "url": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/cajas-antes-despues-v1.mp4"
+    }
+   ],
+   "catalogo": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/catalogo-cajas-v1.pdf",
+   "plano": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/plano-cajas-v1.jpg"
+  },
+  {
+   "id": "orcotuna",
+   "nombre": "Residencial Elino",
+   "zona": "Orcotuna - Concepción",
+   "color": "43A047",
+   "desde": 25000,
+   "inicialPct": 50,
+   "meses": 12,
+   "pago": "50 % de inicial y hasta 12 meses sin intereses",
+   "papeles": "Compraventa notarial + Registros Públicos",
+   "referencias": [
+    "A 3 minutos de la Volvo",
+    "Cerca de la futura planta de Coca-Cola"
+   ],
+   "lat": -11.978534,
+   "lng": -75.281368,
+   "mapa": "https://maps.app.goo.gl/RiqnRXjqPENbczuD9",
+   "videos": [
+    {
+     "titulo": "Video explicado",
+     "url": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/orcotuna-explicado-v1.mp4"
+    },
+    {
+     "titulo": "Antes y después",
+     "url": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/orcotuna-antes-despues-v1.mp4"
+    }
+   ],
+   "catalogo": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/catalogo-orcotuna-v1.pdf",
+   "plano": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/plano-orcotuna-v1.jpg"
+  },
+  {
+   "id": "huachac",
+   "nombre": "Residencial El Cielo",
+   "zona": "Huachac - Chupaca",
+   "color": "1E88E5",
+   "desde": 38000,
+   "inicialPct": 50,
+   "meses": 12,
+   "pago": "50 % de inicial y hasta 1 año sin intereses",
+   "papeles": "Matriz registrada en Registros Públicos",
+   "referencias": [
+    "A 5 minutos del óvalo de Huachac",
+    "A 3 minutos de la entrada de Huachac"
+   ],
+   "lat": -12.037559,
+   "lng": -75.323034,
+   "mapa": "https://maps.app.goo.gl/mNhmC5PFyHbzHTfj6",
+   "videos": [
+    {
+     "titulo": "Video del proyecto",
+     "url": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/huachac-el-cielo-v1.mp4"
+    }
+   ],
+   "catalogo": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/catalogo-huachac-v1.pdf",
+   "plano": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/plano-huachac-v1.jpg"
+  },
+  {
+   "id": "el-tambo",
+   "nombre": "Residencial Esmeralda",
+   "zona": "El Tambo",
+   "color": "6D4C41",
+   "desde": 115000,
+   "inicialPct": 50,
+   "pago": "Preventa con 50 % de inicial · últimos lotes",
+   "papeles": "Habilitación urbana + título independizado",
+   "referencias": [
+    "A 7 minutos de la Universidad Continental"
+   ],
+   "lat": -12.033216,
+   "lng": -75.206964,
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-12.033216%2C-75.206964",
+   "videos": [
+    {
+     "titulo": "Video explicado",
+     "url": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/el-tambo-explicado-v1.mp4"
+    },
+    {
+     "titulo": "Antes y después",
+     "url": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/el-tambo-antes-despues-v1.mp4"
+    }
+   ],
+   "catalogo": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/catalogo-el-tambo-v1.pdf",
+   "plano": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/kit-v1/plano-el-tambo-v1.jpg"
+  }
+ ]
+}
