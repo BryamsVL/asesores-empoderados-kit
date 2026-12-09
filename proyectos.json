@@ -1,7 +1,7 @@
 {
  "version": 2,
  "app": {
-  "build": 4,
+  "build": 6,
   "apk": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/app/AsesoresEmpoderados.apk"
  },
  "proyectos": [
