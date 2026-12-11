@@ -1,7 +1,7 @@
 {
  "version": 2,
  "app": {
-  "build": 6,
+  "build": 9,
   "apk": "https://github.com/BryamsVL/asesores-empoderados-kit/releases/download/app/AsesoresEmpoderados.apk"
  },
  "proyectos": [
@@ -21,6 +21,14 @@
    "lat": -11.926419,
    "lng": -75.33401,
    "mapa": "https://maps.app.goo.gl/oxJegMnNSvHYK9m76",
+   "anuncio": [
+    "🚨*Lotes en Mito - Concepción*🚨",
+    "✅*Lotes desde S/ 9,900* de 100 m² a más",
+    "✅*Inicial de S/ 5,000 y el resto hasta 6 meses sin intereses*",
+    "✅A 5 minutos de la plaza de Mito",
+    "✅Inscrito en Registros Públicos + *compraventa notarial*",
+    "✅Ideal para casa de campo o para invertir"
+   ],
    "videos": [
     {
      "titulo": "Video explicado",
@@ -49,6 +57,14 @@
    "lat": -11.916438,
    "lng": -75.336007,
    "mapa": "https://maps.app.goo.gl/BUcn9vwbczisXiGL9",
+   "anuncio": [
+    "🚨*Lotes en Concepción*🚨",
+    "✅*Lotes desde S/ 12 mil* de 100 m², con áreas verdes",
+    "✅*Inicial del 50 % y el resto hasta 6 meses sin intereses*",
+    "✅A 7 minutos de la plaza de Concepción y a 3 de la Carretera Central",
+    "✅A 3 cuadras del ferrocarril",
+    "✅*Inscrito en Registros Públicos*"
+   ],
    "videos": [
     {
      "titulo": "Así nace tu barrio",
@@ -76,6 +92,14 @@
    "lat": -12.054868,
    "lng": -75.180817,
    "mapa": "https://maps.app.goo.gl/TcaY9mbahnVphzc69",
+   "anuncio": [
+    "🚨*Lotes en Huancayo - Mirador Bicentenario*🚨",
+    "✅*Lotes desde S/ 17 mil* de 100 m² a más",
+    "✅*Inicial de S/ 8,000 y el resto hasta 6 meses sin intereses*",
+    "✅A 3 minutos del Parque Bicentenario y a 10 de la U. Continental y la UPLA",
+    "✅Matriz en Registros Públicos + *compraventa notarial*",
+    "✅Ideal para construir o invertir"
+   ],
    "videos": [
     {
      "titulo": "Video del proyecto",
@@ -100,6 +124,14 @@
    "lat": -11.99474,
    "lng": -75.236289,
    "mapa": "https://maps.app.goo.gl/i4STwEoXmeyNmCLv9",
+   "anuncio": [
+    "🚨*Lotes en San Agustín de Cajas*🚨",
+    "✅*Lotes desde S/ 20 mil* de 100 y 120 m²",
+    "✅Con avenida de 14 metros y buenas ubicaciones",
+    "✅A 15 minutos de la UNCP",
+    "✅Matriz registrada en Registros Públicos + *compraventa notarial*",
+    "✅*Facilidades de pago: 12 meses sin intereses*"
+   ],
    "videos": [
     {
      "titulo": "Video explicado",
@@ -130,6 +162,14 @@
    "lat": -11.978534,
    "lng": -75.281368,
    "mapa": "https://maps.app.goo.gl/RiqnRXjqPENbczuD9",
+   "anuncio": [
+    "🚨*Lotes en Orcotuna - Residencial Elino*🚨",
+    "✅*Lotes desde S/ 25 mil* de 100 m²",
+    "✅*Inicial del 50 % y el resto hasta 12 meses sin intereses*",
+    "✅A 3 minutos de la Volvo y de la futura planta de Coca-Cola",
+    "✅Contará con luz, agua, veredas y parque",
+    "✅Inscrito en Registros Públicos + *compraventa notarial*"
+   ],
    "videos": [
     {
      "titulo": "Video explicado",
@@ -160,6 +200,13 @@
    "lat": -12.037559,
    "lng": -75.323034,
    "mapa": "https://maps.app.goo.gl/mNhmC5PFyHbzHTfj6",
+   "anuncio": [
+    "🚨*Lotes en Huachac - Chupaca*🚨",
+    "✅*Lotes desde S/ 38 mil* de 100 m²",
+    "✅*Inicial del 50 % y el resto hasta 1 año sin intereses*",
+    "✅En la avenida principal, a 5 minutos del óvalo de Huachac",
+    "✅*Matriz registrada en Registros Públicos*"
+   ],
    "videos": [
     {
      "titulo": "Video del proyecto",
@@ -184,6 +231,14 @@
    "lat": -12.033216,
    "lng": -75.206964,
    "mapa": "https://www.google.com/maps/search/?api=1&query=-12.033216%2C-75.206964",
+   "anuncio": [
+    "🚨*Lotes en El Tambo - Residencial Esmeralda*🚨",
+    "✅*Lotes desde S/ 115 mil* de 100 m²",
+    "✅*Preventa con 50 % de inicial* · últimos lotes",
+    "✅Con agua, luz y desagüe",
+    "✅A 7 minutos de la Universidad Continental",
+    "✅*Habilitación urbana + título independizado*"
+   ],
    "videos": [
     {
      "titulo": "Video explicado",
